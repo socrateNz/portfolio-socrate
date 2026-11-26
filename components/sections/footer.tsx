@@ -9,7 +9,7 @@ const socialLinks = [
   { icon: Github, href: "https://github.com/socrateNz", label: "GitHub" },
   { icon: Linkedin, href: "https://www.linkedin.com/in/socrate-nzogning-mbonda?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=ios_app", label: "LinkedIn" },
   { icon: Twitter, href: "https://x.com/NzogningS", label: "Twitter" },
-  { icon: Mail, href: "mailto:snzogning0@gmail.com", label: "Email" },
+  { icon: Mail, href: "mailto:etarcosdev@tacynt.com", label: "Email" },
 ]
 
 export function Footer() {
@@ -65,7 +65,7 @@ export function Footer() {
 
               <div className="footer-list is-center">
                 <UnderlineLink href="tel:+237656954474">+237 6 56 95 44 74</UnderlineLink>
-                <UnderlineLink href="mailto:snzogning0@gmail.com">snzogning0@gmail.com</UnderlineLink>
+                <UnderlineLink href="mailto:etarcosdev@tacynt.com">etarcosdev@tacynt.com</UnderlineLink>
               </div>
 
               <div className="footer-list is-right">

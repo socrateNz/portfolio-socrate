@@ -89,7 +89,7 @@ export function Contact() {
                     <h3 className="testimonial-title">{t("cardTitle")}</h3>
                     <p className="testimonial-text">{t("cardText")}</p>
                     <div className="contact-list">
-                      <UnderlineLink href="mailto:snzogning0@gmail.com">snzogning0@gmail.com</UnderlineLink>
+                      <UnderlineLink href="mailto:etarcosdev@tacynt.com">etarcosdev@tacynt.com</UnderlineLink>
                       <UnderlineLink href="tel:+237656954474">+237 6 56 95 44 74</UnderlineLink>
                     </div>
                   </div>

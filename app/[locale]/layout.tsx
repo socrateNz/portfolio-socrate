@@ -68,7 +68,7 @@ const personJsonLd = {
   jobTitle: 'Full Stack Web & Mobile Developer',
   url: SITE_URL,
   image: `${SITE_URL}/profil.webp`,
-  email: 'mailto:snzogning0@gmail.com',
+  email: 'mailto:etarcosdev@tacynt.com',
   address: { '@type': 'PostalAddress', addressLocality: 'Douala', addressCountry: 'CM' },
   knowsAbout: ['React', 'Next.js', 'TypeScript', 'Node.js', 'React Native', 'MongoDB'],
   sameAs: SOCIAL_LINKS,
