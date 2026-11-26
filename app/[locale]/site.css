@@ -565,6 +565,20 @@
   line-height: 1;
 }
 .header-title-wrap { position: relative; }
+/* Seasonal decoration on the final "S" (lib/festivals.ts) — sized in em so it scales with the title */
+.festive-deco {
+  --title-shift: 1.5rem; /* mirrors .header-title { bottom } */
+  position: absolute;
+  z-index: 6;
+  font-size: 20vw;
+  width: .48em;
+  height: .4em;
+  right: -.1em;
+  top: calc(-.19em + var(--title-shift));
+  transform-origin: 20% 90%;
+  filter: drop-shadow(0 .02em .03em rgba(0, 0, 0, .45));
+  cursor: default;
+}
 .header-description {
   color: var(--neutral-2);
   font-size: 1.25rem;
@@ -1233,12 +1247,14 @@
 /* ---------- Responsive ---------- */
 @media (min-width: 1280px) {
   .header-title { bottom: -2rem; }
+  .festive-deco { --title-shift: 2rem; }
   .stat-subtitle { font-size: 1.25rem; }
   .testimonial-title { font-size: 2.5rem; }
 }
 @media (min-width: 1440px) {
   .site { --h2-size: 12rem; }
   .header-title { font-size: 18rem; }
+  .festive-deco { font-size: 18rem; }
   .copyright-symbol { font-size: 3rem; right: -3rem; }
   .intro-content { max-width: 55rem; }
   .intro-text { font-size: 5rem; }
@@ -1291,6 +1307,7 @@
   .logo-line, .logo-text { display: none; }
   .header-component-grid { height: 40rem; }
   .header-title { font-size: 24vw; bottom: -.75rem; }
+  .festive-deco { font-size: 24vw; --title-shift: .75rem; }
   .copyright-symbol { font-size: 1.75rem; right: -1.75rem; }
   .header-inner-grid { grid-template-columns: 1fr; gap: 1rem; justify-items: center; }
   .social-list, .service-marquee-component { grid-area: auto; }

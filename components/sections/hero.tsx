@@ -6,6 +6,7 @@ import { Github, Linkedin, Twitter } from "lucide-react"
 import { useTranslations } from "next-intl"
 import { EASE_OUT } from "@/components/site/primitives"
 import { HeroParticles } from "./hero-particles"
+import { FestiveDecoration, useFestival } from "./festive"
 
 const TRAIL_IMAGES = ["/carino.webp", "/uijp2.webp", "/pipeline.webp", "/code.webp", "/etarcosold.webp"]
 const TITLE = "Etarcos"
@@ -24,6 +25,7 @@ export function Hero() {
   const [serviceIndex, setServiceIndex] = useState(0)
   const [trail, setTrail] = useState<TrailItem[]>([])
   const last = useRef({ x: 0, y: 0, img: 0, id: 0 })
+  const festival = useFestival()
 
   useEffect(() => {
     const id = setInterval(() => setServiceIndex((i) => (i + 1) % services.length), 2200)
@@ -49,7 +51,7 @@ export function Hero() {
     <header id="home" className="section-home-header" onMouseMove={onMouseMove}>
       <div className="header-component-grid">
         <div className="background-video-wrap">
-          <HeroParticles />
+          <HeroParticles mode={festival?.particles ?? "default"} />
         </div>
 
         <div className="trail-layer" aria-hidden="true">
@@ -70,14 +72,16 @@ export function Hero() {
 
         <div className="header-content-wrap">
           <div className="header-title-wrap">
-            <motion.div
+            {/* Seasonal decoration sits where the ® is, so the ® steps aside during festivals */}
+            {festival && <FestiveDecoration key={festival.id} type={festival.decoration} />}
+            {!festival && <motion.div
               className="copyright-symbol"
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}
               transition={{ duration: 1, delay: 1 }}
             >
               ®
-            </motion.div>
+            </motion.div>}
             <h1 className="header-title" aria-label={TITLE}>
               {TITLE.split("").map((char, i) => (
                 <motion.span
